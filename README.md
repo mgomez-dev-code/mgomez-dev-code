@@ -21,7 +21,7 @@ A full-stack inventory management application for small businesses, with product
 
 - **Architecture:** Clean Architecture, dependency injection, and transactional stock operations with concurrency protection.
 - **Quality:** Unit, integration, and end-to-end testing with xUnit, Vitest, React Testing Library, and Playwright.
-- **Delivery:** GitHub Actions CI/CD, Azure App Service, Azure Static Web Apps, and PostgreSQL hosted on Neon. Live deployment is managed separately from the public repository's independent CI.
+- **Delivery:** GitHub Actions CI/CD, Azure App Service, Azure Static Web Apps, and PostgreSQL hosted on Aiven. Live deployment is managed separately from the public repository's independent CI.
 
 _The live demo runs on free-tier infrastructure. The first request after inactivity may take longer, and shared demo data is reset daily._
 
